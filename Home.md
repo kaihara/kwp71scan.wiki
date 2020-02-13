@@ -1,4 +1,4 @@
-## :construction: Currently under development. :construction:
+## :This page is under construction :construction:
 
 Welcome to the kwp71scan wiki!
 
