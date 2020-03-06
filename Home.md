@@ -3,5 +3,18 @@
 Welcome to the kwp71scan wiki!
 
 # circuit diagram
-![IMG_0283](https://user-images.githubusercontent.com/3794315/76084060-6d60b480-5ff2-11ea-90e9-41caf3978176.JPG)
+
 ![IMG_0283](https://user-images.githubusercontent.com/3794315/76084300-e95afc80-5ff2-11ea-9a2f-32e23823cd01.JPG)
+
+## Parts
+1 x Arduino UNO  
+1 x L9637D (driver with ISO 9141 interface)  
+1 x 16x2 LCD HD44780 or compatible  
+1 x 2N3940 transistor  
+1 x 4.7μF ceramic capacitor  
+2 x 100nF ceramic capacitor  
+2 x 1K Ohm resistor  
+2 x 510 Ohm resistor  
+1 x 470 Ohm resistor (Optional)  
+1 x LED (Optional)  
+
