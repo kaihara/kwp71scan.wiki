@@ -7,7 +7,7 @@ Welcome to the kwp71scan wiki!
 ![IMG_0283](https://user-images.githubusercontent.com/3794315/76084300-e95afc80-5ff2-11ea-9a2f-32e23823cd01.JPG)
 
 ## Parts
-1 x Arduino UNO  
+1 x Arduino Nano Every / Arduino Nano / Arduino UNO  
 1 x L9637D (driver with ISO 9141 interface)  
 1 x 16x2 LCD HD44780 or compatible  
 1 x 2N3940 transistor  
