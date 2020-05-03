@@ -5,7 +5,7 @@ Welcome to the kwp71scan wiki!
 # circuit diagram
 
 Overview
-[![image](https://user-images.githubusercontent.com/3794315/80807371-00375d00-8bf8-11ea-924a-540d9c05acd6.png)](https://user-images.githubusercontent.com/3794315/80807371-00375d00-8bf8-11ea-924a-540d9c05acd6.png){:target="_blank"}
+[![image](https://user-images.githubusercontent.com/3794315/80807371-00375d00-8bf8-11ea-924a-540d9c05acd6.png)](https://user-images.githubusercontent.com/3794315/80807371-00375d00-8bf8-11ea-924a-540d9c05acd6.png){:target="_blank" rel="noopener"}
 
 kwp71scan circuit diagram  
 ![image](https://user-images.githubusercontent.com/3794315/80909466-a2c01f00-8d63-11ea-9c1f-f79692f0be70.png)
