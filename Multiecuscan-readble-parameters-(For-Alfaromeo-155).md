@@ -1,4 +1,4 @@
-| Parameter | Unit | Query(*) | ECU response |
+| Parameter | Unit | Query(sample) | ECU response(sample) |
 | ---- | ---- | ---- | ---- |
 | Engine speed | rpm | 06 6E 01 02 00 3B 03 | 05 6F FE 00 00 03 | 
 | Engine temperature | c | 04 34 08 03 03 | 05 35 FB 00 FF 03 | 
