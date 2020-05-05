@@ -1,8 +1,8 @@
 | Parameter | Unit | Read From | Query(sample) | ECU response(sample) |
 | ---- | ---- | ---- | ---- | ---- |
 | Engine speed | rpm | RAM | 06 6E 01 02 00 3B 03 | 05 6F FE 00 00 03 | 
-| Engine temperature | c | ADC | 04 34 08 03 03 | 05 35 FB 00 FF 03 | 
-| Air temperature | c | ADC | 04 AC 08 02 03 | 05 4D FB 00 FF 03 | 
+| Engine temperature | °C | ADC | 04 34 08 03 03 | 05 35 FB 00 FF 03 | 
+| Air temperature | °C | ADC | 04 AC 08 02 03 | 05 4D FB 00 FF 03 | 
 | Air quantity | kg/h | RAM | 06 EC 01 02 00 B3 03 | 05 ED FE 00 00 03 | 
 | Airflow meter signal | V | ADC | 04 32 08 00 03 | 05 33 FB 00 FF 03 | 
 | Spark advance | deg. | RAM | 06 E4 01 01 00 50 03 | 04 E5 FE 00 03 | 
