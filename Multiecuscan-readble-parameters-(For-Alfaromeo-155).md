@@ -19,6 +19,6 @@
 | Self-adaptive FRA parameter |  |
 | Self-adaptive TRA parameter |  |
 | Evaporation conister control | % |
-| A/C Compressor |  |
-| Universal code |  |
-| Engine startup |  |
+| A/C Compressor | ON / OFF |
+| Universal code | recieved or not |
+| Engine startup | Allowed or not |
