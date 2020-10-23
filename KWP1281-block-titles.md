@@ -1,5 +1,5 @@
 Block bytes of KWP71 and KPW1281 are similar.  
-However, it is not known whether they are the same.   
+But they are not the same.   
 
 [See FIAT 9141](https://github.com/kaihara/kwp71scan/wiki/FIAT-9141-block-title)
 
