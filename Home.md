@@ -6,7 +6,7 @@ Welcome to the kwp71scan wiki!
 [![image](https://user-images.githubusercontent.com/3794315/80807371-00375d00-8bf8-11ea-924a-540d9c05acd6.png)](https://user-images.githubusercontent.com/3794315/80807371-00375d00-8bf8-11ea-924a-540d9c05acd6.png)
 
 **kwp71scan circuit diagram**  
-[![image](https://user-images.githubusercontent.com/3794315/80909466-a2c01f00-8d63-11ea-9c1f-f79692f0be70.png)](https://user-images.githubusercontent.com/3794315/80909466-a2c01f00-8d63-11ea-9c1f-f79692f0be70.png)
+[![image](https://user-images.githubusercontent.com/3794315/98248598-83c37380-1fb8-11eb-9cd7-ccebfe2f506d.png)](https://user-images.githubusercontent.com/3794315/98248598-83c37380-1fb8-11eb-9cd7-ccebfe2f506d.png)
 
 ## Parts
 1 x Arduino Nano Every / Arduino Nano / Arduino UNO  
